@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>40 Hadis Pilihan | Khusus Anda</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      .hadis-category-title {
+        text-align: center;
+        color: var(--gold-light);
+        margin: 60px 0 30px;
+        font-size: 1.8rem;
+        border-bottom: 2px solid rgba(212, 175, 55, 0.2);
+        padding-bottom: 15px;
+        width: fit-content;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .hadis-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+        gap: 25px;
+        padding: 0 8%;
+      }
+      .hadis-card {
+        background: var(--glass);
+        border: 1px solid var(--glass-border);
+        border-radius: 20px;
+        padding: 30px;
+        transition: 0.3s;
+        position: relative;
+        overflow: hidden;
+      }
+      .hadis-card:hover {
+        border-color: var(--gold);
+        transform: translateY(-5px);
+        box-shadow: 0 10px 30px rgba(212, 175, 55, 0.1);
+      }
+      .hadis-number {
+        position: absolute;
+        top: -15px;
+        right: -15px;
+        font-size: 5rem;
+        font-weight: 800;
+        color: rgba(212, 175, 55, 0.05);
+        z-index: 0;
+        pointer-events: none;
+      }
+      .hadis-content {
+        position: relative;
+        z-index: 1;
+      }
+      .hadis-content h3 {
+        color: var(--gold);
+        margin-bottom: 15px;
+        font-size: 1.1rem;
+      }
+      .hadis-content p {
+        font-size: 0.95rem;
+        color: #f0f0f0;
+        line-height: 1.6;
+        margin-bottom: 15px;
+        font-style: italic;
+      }
+      .hadis-source {
+        font-size: 0.8rem;
+        color: var(--gold-light);
+        font-weight: 600;
+        display: block;
+        text-align: right;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        padding-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stars"></div>
+    <div class="glow-orb"></div>
+
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">RAMADAN<span>KINGDOM</span></div>
+        <div class="nav-menu">
+          <a href="index.html">Beranda</a>
+          <a href="index.html#prayer-times">Jadwal Shalat</a>
+          <a href="quran.html">Al-Qur'an</a>
+          <a href="doa.html">Kumpulan Doa</a>
+          <a href="fikih.html">Fikih & Adab</a>
+          <a href="hadis.html" class="highlight-link">Hadis</a>
+        </div>
+      </div>
+    </nav>
+
+    <main style="padding-top: 100px">
+      <section class="content-section">
+        <div class="section-header">
+          <h2 class="gold-gradient-text">Arba'in Hadis Ramadan</h2>
+          <p>Kumpulan 40 Hadis Sahih sebagai pelita jiwa bagi Anda</p>
+        </div>
+
+        <h3 class="hadis-category-title">Bab I: Keutamaan Ramadan & Puasa</h3>
+        <div class="hadis-grid">
+          <div class="hadis-card">
+            <div class="hadis-number">01</div>
+            <div class="hadis-content">
+              <h3>Pengampunan Dosa Masa Lalu</h3>
+              <p>
+                "Barangsiapa berpuasa Ramadan atas dasar iman dan mengharap
+                pahala dari Allah, maka dosanya yang telah lalu akan diampuni."
+              </p>
+              <span class="hadis-source"
+                >HR. Bukhari No. 38 & Muslim No. 760</span
+              >
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">02</div>
+            <div class="hadis-content">
+              <h3>Pintu Surga Dibuka</h3>
+              <p>
+                "Apabila Ramadan tiba, pintu surga dibuka, pintu neraka ditutup,
+                dan setan-setan dibelenggu."
+              </p>
+              <span class="hadis-source"
+                >HR. Bukhari No. 1899 & Muslim No. 1079</span
+              >
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">03</div>
+            <div class="hadis-content">
+              <h3>Bau Mulut Orang Berpuasa</h3>
+              <p>
+                "Sungguh bau mulut orang yang berpuasa lebih harum di sisi Allah
+                daripada bau minyak misk (kasturi)."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1894</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">04</div>
+            <div class="hadis-content">
+              <h3>Pintu Surga Ar-Rayyan</h3>
+              <p>
+                "Sesungguhnya di surga ada sebuah pintu yang bernama Ar-Rayyan,
+                yang hanya dimasuki oleh orang-orang yang berpuasa pada hari
+                kiamat..."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1896</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">05</div>
+            <div class="hadis-content">
+              <h3>Puasa adalah Perisai</h3>
+              <p>
+                "Puasa adalah perisai (dari siksa neraka). Maka janganlah ia
+                berkata kotor dan jangan berbuat kebodohan (bertengkar)..."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1894</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">06</div>
+            <div class="hadis-content">
+              <h3>Pahala Khusus Milik Allah</h3>
+              <p>
+                "Setiap amal anak Adam dilipatgandakan pahalanya... Allah
+                berfirman: 'Kecuali puasa, karena ia untuk-Ku dan Aku sendiri
+                yang akan membalasnya'."
+              </p>
+              <span class="hadis-source">HR. Muslim No. 1151</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">07</div>
+            <div class="hadis-content">
+              <h3>Dua Kegembiraan</h3>
+              <p>
+                "Bagi orang yang berpuasa ada dua kegembiraan: kegembiraan
+                ketika berbuka dan kegembiraan ketika bertemu Tuhannya."
+              </p>
+              <span class="hadis-source">HR. Muslim No. 1151</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">08</div>
+            <div class="hadis-content">
+              <h3>Doa yang Tidak Tertolak</h3>
+              <p>
+                "Tiga orang yang doanya tidak tertolak: pemimpin yang adil,
+                orang yang berpuasa sampai ia berbuka, dan doa orang yang
+                terzalimi."
+              </p>
+              <span class="hadis-source">HR. Tirmidzi No. 3598</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">09</div>
+            <div class="hadis-content">
+              <h3>Puasa Menghapus Fitnah</h3>
+              <p>
+                "Fitnah (ujian) seseorang pada keluarga, harta, jiwa, dan
+                tetangganya, dapat dihapuskan dengan puasa, shalat, sedekah,
+                serta amar makruf nahi mungkar."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 525</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">10</div>
+            <div class="hadis-content">
+              <h3>Jauh dari Neraka</h3>
+              <p>
+                "Barangsiapa berpuasa satu hari di jalan Allah, niscaya Allah
+                menjauhkan wajahnya dari api neraka sejauh (perjalanan) tujuh
+                puluh tahun."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 2840</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="hadis-category-title">Bab II: Adab & Sunnah Berpuasa</h3>
+        <div class="hadis-grid">
+          <div class="hadis-card">
+            <div class="hadis-number">11</div>
+            <div class="hadis-content">
+              <h3>Keberkahan Sahur</h3>
+              <p>
+                "Makan sahurlah kalian, karena sesungguhnya dalam makan sahur
+                itu terdapat keberkahan."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1923</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">12</div>
+            <div class="hadis-content">
+              <h3>Menyegerakan Berbuka</h3>
+              <p>
+                "Manusia akan senantiasa berada dalam kebaikan selama mereka
+                menyegerakan berbuka puasa."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1957</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">13</div>
+            <div class="hadis-content">
+              <h3>Sunnah Kurma</h3>
+              <p>
+                "Apabila salah seorang di antara kalian berbuka, hendaklah ia
+                berbuka dengan kurma, karena kurma itu membawa berkah. Jika
+                tidak ada, dengan air..."
+              </p>
+              <span class="hadis-source">HR. Abu Dawud No. 2355</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">14</div>
+            <div class="hadis-content">
+              <h3>Memberi Makan Orang Berbuka</h3>
+              <p>
+                "Barangsiapa memberi makan berbuka kepada orang yang berpuasa,
+                maka ia mendapat pahala seperti pahala orang itu tanpa
+                mengurangi pahalanya sedikitpun."
+              </p>
+              <span class="hadis-source">HR. Tirmidzi No. 807</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">15</div>
+            <div class="hadis-content">
+              <h3>Meninggalkan Perkataan Dusta</h3>
+              <p>
+                "Barangsiapa tidak meninggalkan perkataan dusta dan perbuatan
+                buruk, maka Allah tidak butuh pada amalannya meninggalkan makan
+                dan minum."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1903</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">16</div>
+            <div class="hadis-content">
+              <h3>Menahan Diri saat Dicela</h3>
+              <p>
+                "Jika seseorang mencelanya atau memeranginya, hendaklah ia
+                berkata: 'Sesungguhnya aku sedang berpuasa, sesungguhnya aku
+                sedang berpuasa'."
+              </p>
+              <span class="hadis-source">HR. Muslim No. 1151</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">17</div>
+            <div class="hadis-content">
+              <h3>Makan & Minum karena Lupa</h3>
+              <p>
+                "Barangsiapa lupa sedang ia berpuasa, lalu ia makan atau minum,
+                maka sempurnakanlah puasanya karena Allah-lah yang memberinya
+                makan dan minum."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1933</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">18</div>
+            <div class="hadis-content">
+              <h3>Berpuasa dalam Perjalanan (Safar)</h3>
+              <p>
+                "Bukanlah suatu kebaikan berpuasa dalam keadaan safar (jika
+                memberatkan)."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1946</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">19</div>
+            <div class="hadis-content">
+              <h3>Kedermawanan Nabi di Bulan Ramadan</h3>
+              <p>
+                "Nabi SAW adalah orang yang paling dermawan, dan beliau lebih
+                dermawan lagi di bulan Ramadan saat Jibril menemuinya."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 6</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">20</div>
+            <div class="hadis-content">
+              <h3>Hukum Muntah</h3>
+              <p>
+                "Barangsiapa yang terpaksa muntah, maka ia tidak wajib qadha.
+                Dan barangsiapa yang sengaja muntah, maka ia wajib qadha."
+              </p>
+              <span class="hadis-source">HR. Tirmidzi No. 720</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="hadis-category-title">Bab III: Lailatul Qadar & Tarawih</h3>
+        <div class="hadis-grid">
+          <div class="hadis-card">
+            <div class="hadis-number">21</div>
+            <div class="hadis-content">
+              <h3>Pahala Tarawih (Qiyam Ramadan)</h3>
+              <p>
+                "Barangsiapa melakukan qiyam (shalat Tarawih) di bulan Ramadan
+                karena iman dan mengharap pahala, maka diampuni dosanya yang
+                telah lalu."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 37</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">22</div>
+            <div class="hadis-content">
+              <h3>Mencari Lailatul Qadar</h3>
+              <p>
+                "Carilah Lailatul Qadar pada malam-malam ganjil di sepuluh hari
+                terakhir bulan Ramadan."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 2017</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">23</div>
+            <div class="hadis-content">
+              <h3>Menghidupkan 10 Malam Terakhir</h3>
+              <p>
+                "Apabila memasuki sepuluh hari terakhir, Rasulullah SAW
+                mengencangkan sarungnya (menjauhi istri), menghidupkan malamnya,
+                dan membangunkan keluarganya."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 2024</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">24</div>
+            <div class="hadis-content">
+              <h3>Pahala Lailatul Qadar</h3>
+              <p>
+                "Barangsiapa melaksanakan shalat pada malam Lailatul Qadar
+                karena iman dan mengharap pahala, maka diampuni dosanya yang
+                telah lalu."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1901</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">25</div>
+            <div class="hadis-content">
+              <h3>Doa Lailatul Qadar</h3>
+              <p>
+                Aisyah RA bertanya tentang doa Lailatul Qadar. Nabi menjawab:
+                "Ucapkanlah: Allahumma innaka 'afuwwun tuhibbul 'afwa fa'fu
+                'annii."
+              </p>
+              <span class="hadis-source">HR. Tirmidzi No. 3513</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">26</div>
+            <div class="hadis-content">
+              <h3>I'tikaf di Masjid</h3>
+              <p>
+                "Nabi SAW selalu ber-i'tikaf pada sepuluh hari terakhir bulan
+                Ramadan sampai beliau wafat, kemudian istri-istri beliau
+                ber-i'tikaf setelahnya."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 2026</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">27</div>
+            <div class="hadis-content">
+              <h3>Tarawih Berjamaah</h3>
+              <p>
+                "Barangsiapa yang shalat (Tarawih) bersama imam sampai selesai,
+                maka dicatat baginya shalat semalam suntuk."
+              </p>
+              <span class="hadis-source">HR. Tirmidzi No. 806</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">28</div>
+            <div class="hadis-content">
+              <h3>Tanda Lailatul Qadar</h3>
+              <p>
+                "Malam Lailatul Qadar adalah malam yang tenang, tidak panas dan
+                tidak dingin. Matahari pada pagi harinya terbit tanpa sinar yang
+                menyengat."
+              </p>
+              <span class="hadis-source">HR. Ahmad</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">29</div>
+            <div class="hadis-content">
+              <h3>Tadarusan Al-Qur'an</h3>
+              <p>
+                "Jibril menemui Nabi SAW setiap malam di bulan Ramadan untuk
+                membacakan (menyimak) Al-Qur'an kepada beliau."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1902</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">30</div>
+            <div class="hadis-content">
+              <h3>Kerugian Orang yang Mengabaikan</h3>
+              <p>
+                "Celakalah seseorang yang bulan Ramadan masuk padanya, lalu
+                bulan itu berlalu sebelum dosanya diampuni."
+              </p>
+              <span class="hadis-source">HR. Tirmidzi No. 3545</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="hadis-category-title">Bab IV: Akhlak & Amal Saleh</h3>
+        <div class="hadis-grid">
+          <div class="hadis-card">
+            <div class="hadis-number">31</div>
+            <div class="hadis-content">
+              <h3>Niat Membedakan Amal</h3>
+              <p>
+                "Sesungguhnya setiap amalan tergantung pada niatnya. Dan setiap
+                orang akan mendapatkan apa yang ia niatkan."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 1</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">32</div>
+            <div class="hadis-content">
+              <h3>Menebar Salam</h3>
+              <p>
+                "Kalian tidak akan masuk surga sampai kalian beriman, dan tidak
+                beriman sampai kalian saling mencintai. Maukah kutunjukkan
+                caranya? Tebarkanlah salam."
+              </p>
+              <span class="hadis-source">HR. Muslim No. 54</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">33</div>
+            <div class="hadis-content">
+              <h3>Senyum adalah Sedekah</h3>
+              <p>
+                "Senyummu di hadapan saudaramu adalah (bernilai) sedekah
+                bagimu."
+              </p>
+              <span class="hadis-source">HR. Tirmidzi No. 1956</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">34</div>
+            <div class="hadis-content">
+              <h3>Sebaik-baik Manusia</h3>
+              <p>
+                "Sebaik-baik manusia adalah yang paling bermanfaat bagi manusia
+                lainnya."
+              </p>
+              <span class="hadis-source">HR. Ahmad</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">35</div>
+            <div class="hadis-content">
+              <h3>Jangan Marah</h3>
+              <p>
+                Seseorang berkata: "Berilah aku wasiat." Nabi menjawab: "Jangan
+                marah." Beliau mengulangnya berkali-kali.
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 6116</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">36</div>
+            <div class="hadis-content">
+              <h3>Membaca Al-Qur'an</h3>
+              <p>
+                "Bacalah Al-Qur'an, karena sesungguhnya ia akan datang pada hari
+                Kiamat memberi syafaat bagi pembacanya."
+              </p>
+              <span class="hadis-source">HR. Muslim No. 804</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">37</div>
+            <div class="hadis-content">
+              <h3>Keutamaan Istighfar</h3>
+              <p>
+                "Barangsiapa melazimkan istighfar, Allah akan memberikan jalan
+                keluar dari setiap kesempitan dan rezeki dari arah yang tak
+                disangka-sangka."
+              </p>
+              <span class="hadis-source">HR. Abu Dawud</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">38</div>
+            <div class="hadis-content">
+              <h3>Menutup Aib Orang Lain</h3>
+              <p>
+                "Barangsiapa menutup aib seorang muslim, niscaya Allah akan
+                menutup aibnya di dunia dan di akhirat."
+              </p>
+              <span class="hadis-source">HR. Muslim No. 2699</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">39</div>
+            <div class="hadis-content">
+              <h3>Berbakti Kepada Orang Tua</h3>
+              <p>
+                "Ridha Allah tergantung pada ridha orang tua, dan murka Allah
+                tergantung pada murka orang tua."
+              </p>
+              <span class="hadis-source">HR. Tirmidzi No. 1899</span>
+            </div>
+          </div>
+          <div class="hadis-card">
+            <div class="hadis-number">40</div>
+            <div class="hadis-content">
+              <h3>Dua Kalimat Ringan</h3>
+              <p>
+                "Dua kalimat yang ringan di lisan, berat di timbangan, dan
+                dicintai Ar-Rahman: Subhanallahi wa bihamdih, Subhanallahil
+                'Azhiim."
+              </p>
+              <span class="hadis-source">HR. Bukhari No. 6406</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="main-footer">
+      <p>
+        Dirancang dengan penuh hormat untuk <strong>ANDA</strong> &copy; 2026
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>

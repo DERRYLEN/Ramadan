@@ -1,0 +1,492 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ramadan Ultimate Experience | Khusus Anda</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+      /* === KUTIPAN HARIAN (DIPERBESAR & ADA TOMBOL MANUAL) === */
+      .daily-quote-card {
+        background: linear-gradient(
+          135deg,
+          rgba(212, 175, 55, 0.15) 0%,
+          rgba(2, 4, 8, 0.9) 100%
+        );
+        border-left: 8px solid var(--gold);
+        padding: 50px 60px;
+        border-radius: 0 30px 30px 0;
+        margin: 60px auto;
+        max-width: 1000px;
+        position: relative;
+        overflow: hidden;
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        display: flex;
+        align-items: center;
+      }
+      .quote-icon {
+        position: absolute;
+        top: -20px;
+        right: -20px;
+        color: rgba(212, 175, 55, 0.05);
+        width: 180px;
+        height: 180px;
+      }
+      .quote-content-wrapper {
+        flex: 1;
+        padding: 0 50px; /* Jarak agar teks tidak menabrak tombol */
+        text-align: center;
+      }
+      .quote-text {
+        font-size: 1.8rem;
+        font-style: italic;
+        color: var(--text-white);
+        position: relative;
+        z-index: 1;
+        line-height: 1.8;
+        transition: opacity 0.6s ease-in-out; /* Dipercepat menjadi 0.4 detik */
+      }
+      .quote-author {
+        display: block;
+        margin-top: 20px;
+        font-size: 1.2rem;
+        color: var(--gold);
+        font-weight: 700;
+        text-align: right;
+        transition: opacity 0.6s ease-in-out;
+      }
+      .fade-out {
+        opacity: 0;
+      }
+
+      /* Tombol Slider Manual */
+      .slider-btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background: rgba(212, 175, 55, 0.1);
+        border: 1px solid rgba(212, 175, 55, 0.3);
+        color: var(--gold);
+        border-radius: 50%;
+        width: 45px;
+        height: 45px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        z-index: 10;
+        transition: 0.3s;
+      }
+      .slider-btn:hover {
+        background: var(--gold);
+        color: var(--bg-dark);
+        transform: translateY(-50%) scale(1.1);
+      }
+      .prev-btn {
+        left: 20px;
+      }
+      .next-btn {
+        right: 20px;
+      }
+
+      /* === CAHAYA PENGETAHUAN === */
+      .quick-info-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 20px;
+        padding: 0 8%;
+        margin-top: 50px;
+      }
+      .quick-card {
+        background: rgba(255, 255, 255, 0.02);
+        border: 1px solid var(--glass-border);
+        padding: 25px;
+        border-radius: 15px;
+        transition: 0.3s;
+        display: flex;
+        align-items: flex-start;
+        gap: 15px;
+      }
+      .quick-card:hover {
+        border-color: var(--gold);
+        background: rgba(212, 175, 55, 0.05);
+        transform: translateY(-3px);
+      }
+      .quick-icon {
+        background: rgba(212, 175, 55, 0.1);
+        padding: 12px;
+        border-radius: 12px;
+        color: var(--gold);
+      }
+      .quick-card h4 {
+        color: var(--gold-light);
+        margin-bottom: 8px;
+        font-size: 1.05rem;
+      }
+      .quick-card p {
+        font-size: 0.85rem;
+        color: #ccc;
+        line-height: 1.5;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="stars"></div>
+    <div class="glow-orb"></div>
+
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">RAMADAN<span>KINGDOM</span></div>
+        <div class="nav-menu">
+          <a href="index.html" class="highlight-link">Beranda</a>
+          <a href="#prayer-times">Jadwal Shalat</a>
+          <a href="quran.html">Al-Qur'an</a>
+          <a href="doa.html">Kumpulan Doa</a>
+          <a href="fikih.html">Fikih & Adab</a>
+          <a href="hadis.html">Hadis</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-inner">
+          <div class="hero-text">
+            <span class="pre-title">Portal Spiritual Eksklusif 1447 H</span>
+            <h1 class="arabic-hero">شَهْرُ رَمَضَانَ</h1>
+            <h2 class="main-title">
+              Mencapai Derajat <br /><span>Muttaqin</span>
+            </h2>
+            <p class="description">
+              Ramadan adalah bulan suci penuh berkah. Selamat datang di pusat
+              informasi Ramadan paling komprehensif untuk Anda.
+            </p>
+          </div>
+
+          <div class="countdown-card main-timer">
+            <div class="glass-inner" style="text-align: center">
+              <span
+                class="card-label"
+                style="
+                  display: flex;
+                  justify-content: center;
+                  align-items: center;
+                  gap: 10px;
+                  font-size: 1rem;
+                  letter-spacing: 2px;
+                "
+              >
+                <i data-lucide="sunset" class="gold-text"></i> MENUJU IFTAR
+                (MAGHRIB)
+              </span>
+
+              <div id="main-countdown" class="modern-timer">
+                <div class="time-box">
+                  <span id="timer-hours">00</span>
+                  <small>JAM</small>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-box">
+                  <span id="timer-minutes">00</span>
+                  <small>MENIT</small>
+                </div>
+                <span class="separator">:</span>
+                <div class="time-box">
+                  <span id="timer-seconds">00</span>
+                  <small>DETIK</small>
+                </div>
+              </div>
+
+              <div class="progress-container">
+                <div class="progress-fill"></div>
+              </div>
+
+              <div class="location-badge" id="location-display">
+                <i data-lucide="map-pin"></i> Mendeteksi Lokasi Anda...
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section
+        class="content-section"
+        style="padding-top: 0; padding-bottom: 50px"
+      >
+        <div class="daily-quote-card" id="daily-quote-container">
+          <button
+            class="slider-btn prev-btn"
+            id="prev-quote-btn"
+            aria-label="Sebelumnya"
+          >
+            <i data-lucide="chevron-left"></i>
+          </button>
+
+          <i data-lucide="quote" class="quote-icon"></i>
+          <div class="quote-content-wrapper">
+            <p class="quote-text" id="daily-quote-text">
+              "Menyiapkan kebijaksanaan..."
+            </p>
+            <span class="quote-author" id="daily-quote-author"></span>
+          </div>
+
+          <button
+            class="slider-btn next-btn"
+            id="next-quote-btn"
+            aria-label="Selanjutnya"
+          >
+            <i data-lucide="chevron-right"></i>
+          </button>
+        </div>
+      </section>
+
+      <section id="prayer-times" class="content-section alternate-bg">
+        <div class="section-header">
+          <h2 class="gold-gradient-text">Jadwal Shalat & Hitungan Mundur</h2>
+          <p id="current-date" class="date-text">-- / -- / --</p>
+          <p
+            style="
+              color: var(--gold-light);
+              font-size: 0.85rem;
+              margin-top: 10px;
+            "
+          >
+            <i>*Tekan kartu shalat untuk melihat panduan niat dan bacaan</i>
+          </p>
+        </div>
+
+        <div class="prayer-grid">
+          <div
+            class="prayer-card glass-box clickable-card"
+            id="fajr-card"
+            onclick="openPrayerGuide('fajr')"
+          >
+            <span class="p-name">Subuh</span>
+            <div class="p-time" id="time-fajr">--:--</div>
+            <div class="p-countdown" id="wait-fajr">Menunggu...</div>
+          </div>
+          <div
+            class="prayer-card glass-box clickable-card"
+            id="dhuhr-card"
+            onclick="openPrayerGuide('dhuhr')"
+          >
+            <span class="p-name">Dzuhur</span>
+            <div class="p-time" id="time-dhuhr">--:--</div>
+            <div class="p-countdown" id="wait-dhuhr">Menunggu...</div>
+          </div>
+          <div
+            class="prayer-card glass-box clickable-card"
+            id="asr-card"
+            onclick="openPrayerGuide('asr')"
+          >
+            <span class="p-name">Ashar</span>
+            <div class="p-time" id="time-asr">--:--</div>
+            <div class="p-countdown" id="wait-asr">Menunggu...</div>
+          </div>
+          <div
+            class="prayer-card glass-box featured-maghrib clickable-card"
+            id="maghrib-card"
+            onclick="openPrayerGuide('maghrib')"
+          >
+            <span class="p-name">Maghrib (Buka)</span>
+            <div class="p-time" id="time-maghrib">--:--</div>
+            <div class="p-countdown" id="wait-maghrib">Menunggu...</div>
+          </div>
+          <div
+            class="prayer-card glass-box clickable-card"
+            id="isha-card"
+            onclick="openPrayerGuide('isha')"
+          >
+            <span class="p-name">Isya</span>
+            <div class="p-time" id="time-isha">--:--</div>
+            <div class="p-countdown" id="wait-isha">Menunggu...</div>
+          </div>
+        </div>
+
+        <div class="quick-info-grid">
+          <div class="quick-card">
+            <div class="quick-icon"><i data-lucide="star"></i></div>
+            <div>
+              <h4>Fase Bulan Ini</h4>
+              <p>
+                Ramadan dibagi menjadi 3 fase: Rahmat (10 hari pertama),
+                Maghfirah (10 hari kedua), dan Pembebasan Api Neraka (10 hari
+                terakhir).
+              </p>
+            </div>
+          </div>
+          <div class="quick-card">
+            <div class="quick-icon"><i data-lucide="book-open"></i></div>
+            <div>
+              <h4>Target Khatam</h4>
+              <p>
+                Untuk mengkhatamkan Al-Qur'an 30 Juz dalam sebulan, Anda cukup
+                membaca 1 Juz (atau sekitar 20 halaman) setiap hari, misal
+                dibagi 4 halaman setiap selesai shalat fardu.
+              </p>
+            </div>
+          </div>
+          <div class="quick-card">
+            <div class="quick-icon"><i data-lucide="heart-handshake"></i></div>
+            <div>
+              <h4>Keutamaan Sedekah</h4>
+              <p>
+                Pahala sedekah di bulan Ramadan dilipatgandakan tak terhingga.
+                Memberi sebiji kurma atau seteguk air untuk orang berbuka sudah
+                bernilai pahala puasa orang tersebut.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <div id="prayer-modal" class="quran-modal">
+      <div class="quran-modal-content" style="max-width: 700px">
+        <div class="quran-modal-header">
+          <div>
+            <h2 id="modal-prayer-name" class="gold-text">Niat Shalat</h2>
+            <p id="modal-prayer-rakaat" class="modal-subtitle">Jumlah Rakaat</p>
+          </div>
+          <button id="close-prayer-btn" class="close-btn">
+            <i data-lucide="x"></i> Tutup
+          </button>
+        </div>
+        <div class="ayah-container" id="prayer-content"></div>
+      </div>
+    </div>
+
+    <footer class="main-footer">
+      <p>
+        Dirancang dengan penuh hormat untuk <strong>ANDA</strong> &copy; 2026
+      </p>
+    </footer>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const quotes = [
+          {
+            text: "Bulan Ramadan adalah (bulan) yang di dalamnya diturunkan Al-Qur'an, sebagai petunjuk bagi manusia...",
+            author: "QS. Al-Baqarah: 185",
+          },
+          {
+            text: "Makan sahurlah kalian, karena sesungguhnya dalam makan sahur itu terdapat keberkahan.",
+            author: "HR. Bukhari",
+          },
+          {
+            text: "Barangsiapa berpuasa Ramadan atas dasar iman dan mengharap pahala dari Allah, maka dosanya yang telah lalu akan diampuni.",
+            author: "HR. Bukhari & Muslim",
+          },
+          {
+            text: "Puasa itu bukan hanya menahan makan dan minum, melainkan menahan diri dari perkataan sia-sia dan kotor.",
+            author: "HR. Ibnu Khuzaimah",
+          },
+          {
+            text: "Ya Allah, sesungguhnya Engkau Maha Pengampun, Engkau menyukai ampunan, maka ampunilah aku.",
+            author: "Doa Lailatul Qadar",
+          },
+          {
+            text: "Tiga orang yang doanya tidak tertolak: pemimpin yang adil, orang yang berpuasa sampai ia berbuka, dan doa orang yang terzalimi.",
+            author: "HR. Tirmidzi",
+          },
+          {
+            text: "Sedekah dapat menghapus dosa sebagaimana air memadamkan api.",
+            author: "HR. Tirmidzi",
+          },
+          {
+            text: "Senyummu di hadapan saudaramu adalah (bernilai) sedekah bagimu.",
+            author: "HR. Tirmidzi",
+          },
+        ];
+
+        const quoteTextEl = document.getElementById("daily-quote-text");
+        const quoteAuthorEl = document.getElementById("daily-quote-author");
+        const prevBtn = document.getElementById("prev-quote-btn");
+        const nextBtn = document.getElementById("next-quote-btn");
+
+        let currentIndex = 0;
+        let slideInterval;
+        let isAnimating = false; // Mencegah klik beruntun agar animasi tidak rusak
+
+        function changeQuote(direction = "next") {
+          if (!quoteTextEl || !quoteAuthorEl || isAnimating) return;
+          isAnimating = true;
+
+          // Animasi menghilang (fade out)
+          quoteTextEl.classList.add("fade-out");
+          quoteAuthorEl.classList.add("fade-out");
+
+          // Tunggu 400ms sampai teks benar-benar pudar
+          setTimeout(() => {
+            if (direction === "next") {
+              currentIndex = (currentIndex + 1) % quotes.length;
+            } else {
+              currentIndex = (currentIndex - 1 + quotes.length) % quotes.length;
+            }
+
+            const q = quotes[currentIndex];
+            quoteTextEl.innerText = `"${q.text}"`;
+            quoteAuthorEl.innerText = `- ${q.author}`;
+
+            // Munculkan kembali (fade in)
+            quoteTextEl.classList.remove("fade-out");
+            quoteAuthorEl.classList.remove("fade-out");
+
+            // Lepaskan kunci animasi setelah selesai muncul
+            setTimeout(() => {
+              isAnimating = false;
+            }, 400);
+          }, 400);
+        }
+
+        // Fungsi memulai putaran otomatis 3 detik
+        function startInterval() {
+          slideInterval = setInterval(() => {
+            changeQuote("next");
+          }, 3000); // 3 Detik
+        }
+
+        // Fungsi mereset timer jika ditekan manual
+        function resetInterval() {
+          clearInterval(slideInterval);
+          startInterval();
+        }
+
+        // Set kutipan pertama saat halaman dimuat
+        if (quoteTextEl && quoteAuthorEl) {
+          quoteTextEl.innerText = `"${quotes[0].text}"`;
+          quoteAuthorEl.innerText = `- ${quotes[0].author}`;
+        }
+
+        // Navigasi Manual Kanan
+        if (nextBtn) {
+          nextBtn.addEventListener("click", () => {
+            changeQuote("next");
+            resetInterval(); // Mulai ulang timer 3 detik
+          });
+        }
+
+        // Navigasi Manual Kiri
+        if (prevBtn) {
+          prevBtn.addEventListener("click", () => {
+            changeQuote("prev");
+            resetInterval(); // Mulai ulang timer 3 detik
+          });
+        }
+
+        // Jalankan Slider Otomatis
+        startInterval();
+      });
+    </script>
+
+    <script src="script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Al-Qur'an 30 Juz | Khusus Anda</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@300;400;600;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <div class="stars"></div>
+    <div class="glow-orb"></div>
+
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">RAMADAN<span>KINGDOM</span></div>
+        <div class="nav-menu">
+          <a href="index.html">Beranda</a>
+          <a href="index.html#prayer-times">Jadwal Shalat</a>
+          <a href="quran.html" class="highlight-link">Al-Qur'an</a>
+          <a href="doa.html">Kumpulan Doa</a>
+          <a href="fikih.html">Fikih & Adab</a>
+          <a href="hadis.html">Hadis</a>
+        </div>
+      </div>
+    </nav>
+
+    <main style="padding-top: 100px">
+      <section id="quran-page" class="content-section">
+        <div class="section-header">
+          <h2 class="gold-gradient-text">Baca Al-Qur'an 30 Juz</h2>
+          <p>Lengkap 114 Surah beserta Latin dan Terjemahannya</p>
+        </div>
+
+        <div
+          id="quran-loading"
+          style="text-align: center; color: var(--gold); margin-bottom: 20px"
+        >
+          <i data-lucide="loader" class="spin-icon"></i> Memuat Mushaf
+          Digital...
+        </div>
+
+        <div class="quran-list-grid" id="surah-list"></div>
+      </section>
+    </main>
+
+    <div id="quran-modal" class="quran-modal">
+      <div class="quran-modal-content">
+        <div class="quran-modal-header">
+          <div>
+            <h2 id="modal-surah-name" class="gold-text">Nama Surah</h2>
+            <p id="modal-surah-info" class="modal-subtitle">
+              Tempat Turun • Jumlah Ayat
+            </p>
+          </div>
+          <button id="close-modal-btn" class="close-btn">
+            <i data-lucide="x"></i> Tutup
+          </button>
+        </div>
+        <div
+          id="modal-loading"
+          style="
+            display: none;
+            text-align: center;
+            padding: 50px;
+            color: var(--gold);
+          "
+        >
+          Memuat Ayat...
+        </div>
+        <div id="ayah-list" class="ayah-container"></div>
+      </div>
+    </div>
+
+    <footer class="main-footer">
+      <p>
+        Dirancang dengan penuh hormat untuk <strong>ANDA</strong> &copy; 2026
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>
